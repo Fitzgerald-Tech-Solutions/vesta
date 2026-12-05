@@ -54,6 +54,10 @@ if [ $1 -ge 2 ]; then
         /usr/local/vesta/upd/fix_dhcprenew.sh
     fi
 
+    xdd=$(which xxd)
+    if [ $? -gt 0 ]; then
+        yum install -y vim-common
+    fi
 fi
 %files
 %{_vestadir}
